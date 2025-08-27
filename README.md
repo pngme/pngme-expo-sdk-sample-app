@@ -1,6 +1,6 @@
 # So, to make this test app work I ran:
 
-### IN THE SDK Directory (https://github.com/pngme/rob-expo-sdk):
+### IN THE SDK Directory ([https://github.com/pngme/pngme-expo-sdk](https://github.com/pngme/pngme-expo-sdk)):
 ```shell
 npm i
 npm run prepare 
