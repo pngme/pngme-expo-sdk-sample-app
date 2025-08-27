@@ -1,0 +1,82 @@
+# Node / package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnpm-debug.log
+
+# Expo / build artifacts
+.expo/
+.expo-shared/
+.expo/web-build/
+web-build/
+dist/
+build/
+
+# Metro / bundler caches
+/.expo-shared/
+/.cache/
+.metro-cache/
+.cache-loader
+tmp/
+tmp-*
+
+# iOS (if present / bare workflow)
+ios/Pods/
+ios/build/
+*.xcworkspace
+*.xcuserdatad
+*.xcuserdata
+*.moved-aside
+DerivedData/
+
+# Android (if present / bare workflow)
+android/.gradle/
+android/app/build/
+android/build/
+*.keystore
+*.jks
+*.keystore.*
+gradle-wrapper.properties
+/local.properties
+
+# Credentials, secrets, environment files
+*.p12
+*.pem
+*.key
+*.crt
+*.jks
+*.keystore
+credentials.json
+credentials-*.json
+*.p8
+.env
+.env.*      # keep an .env.example in repo instead
+
+# Fastlane (if used)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/README.md
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~.nib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / coverage
+*.log
+coverage/
+npm-debug.log*
+yarn-error.log*
+
+# Misc
+coverage/
+.cachebeat/
